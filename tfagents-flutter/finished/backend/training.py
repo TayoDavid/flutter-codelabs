@@ -29,6 +29,8 @@ from tf_agents.replay_buffers import reverb_utils
 from tf_agents.specs import tensor_spec
 from tf_agents.utils import common
 
+import utils.transport
+import utils.session
 BOARD_SIZE = 8
 ITERATIONS = 250000
 COLLECT_EPISODES_PER_ITERATION = 1
